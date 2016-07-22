@@ -17,4 +17,10 @@ Similar to the Button Press report, the first byte is a "tag" or "type" field wh
 
 # Examples
 
+When a user presses button 5, this report is emitted:
+[0x40 0x05 0x00 0x00 0x00 0x00 0x00 0x00]
 
+And when button 5 is released, this report is emitted:
+[0x41 0x05 0x00 0x00 0x00 0x00 0x00 0x00]
+
+Pressing more than one button is undefined/undocumented and strange things will happen.
